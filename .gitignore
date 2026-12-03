@@ -1,0 +1,7 @@
+datasets/
+runs/
+*.pt
+*.pth
+prediction_result.jpg
+venv/
+__pycache__/
